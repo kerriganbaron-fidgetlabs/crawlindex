@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-03T01:26:01.234Z",
+  "generatedAt": "2026-12-04T03:59:39.845Z",
   "vantage": "gha-ubuntu",
   "probeVersion": "3.0.0",
   "rubricVersion": "2.0.0",
   "registryVersion": "1.0.0",
   "crawl": {
     "attempted": 5006,
-    "succeeded": 3652,
-    "failed": 1354,
-    "durationMs": 1995565
+    "succeeded": 3618,
+    "failed": 1388,
+    "durationMs": 1913063
   }
 }
