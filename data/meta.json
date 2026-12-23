@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T09:58:33.757Z",
+  "generatedAt": "2026-12-23T09:31:30.489Z",
   "vantage": "gha-ubuntu",
   "probeVersion": "3.0.0",
   "rubricVersion": "2.0.0",
@@ -8,6 +8,6 @@
     "attempted": 5006,
     "succeeded": 3657,
     "failed": 1349,
-    "durationMs": 1957366
+    "durationMs": 1966555
   }
 }
