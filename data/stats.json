@@ -32682,5 +32682,251 @@
   "agentCard": 12,
   "dateline": 497,
   "authorship": 306
+ },
+ {
+  "day": "2026-12-25",
+  "totalDomains": 3677,
+  "observed": 3630,
+  "meanScore": 65.06,
+  "blockingAnyTier1": 617,
+  "blockingAllTier1": 154,
+  "llmsTxt": 598,
+  "agentsMd": 33,
+  "refusedGptbot": 812,
+  "paymentRequired": 5,
+  "perBot": {
+   "GPTBot": 518,
+   "OAI-SearchBot": 246,
+   "ChatGPT-User": 300,
+   "ClaudeBot": 494,
+   "Claude-User": 276,
+   "Claude-SearchBot": 256,
+   "PerplexityBot": 348,
+   "Perplexity-User": 274,
+   "Google-Extended": 426,
+   "Applebot-Extended": 436,
+   "meta-externalagent": 472,
+   "CCBot": 550,
+   "Amazonbot": 419,
+   "Bytespider": 537,
+   "cohere-ai": 436,
+   "MistralAI-User": 263,
+   "YouBot": 328,
+   "DuckAssistBot": 268,
+   "kagi-fetcher": 167,
+   "Diffbot": 445,
+   "Google-NotebookLM": 200,
+   "TavilyBot": 206,
+   "FirecrawlAgent": 227
+  },
+  "perPlatform": {
+   "contentful": {
+    "total": 56,
+    "blocking": 2
+   },
+   "nextjs": {
+    "total": 323,
+    "blocking": 43
+   },
+   "aem": {
+    "total": 127,
+    "blocking": 6
+   },
+   "nuxt": {
+    "total": 50,
+    "blocking": 1
+   },
+   "wordpress": {
+    "total": 301,
+    "blocking": 50
+   },
+   "gatsby": {
+    "total": 9,
+    "blocking": 0
+   },
+   "sitecore": {
+    "total": 13,
+    "blocking": 0
+   },
+   "hubspot": {
+    "total": 82,
+    "blocking": 3
+   },
+   "webflow": {
+    "total": 14,
+    "blocking": 1
+   },
+   "astro": {
+    "total": 24,
+    "blocking": 2
+   },
+   "framer": {
+    "total": 10,
+    "blocking": 0
+   },
+   "wix": {
+    "total": 3,
+    "blocking": 0
+   },
+   "typo3": {
+    "total": 8,
+    "blocking": 0
+   },
+   "drupal": {
+    "total": 105,
+    "blocking": 6
+   },
+   "sanity": {
+    "total": 32,
+    "blocking": 3
+   },
+   "shopify": {
+    "total": 8,
+    "blocking": 0
+   },
+   "salesforce-commerce": {
+    "total": 2,
+    "blocking": 0
+   },
+   "bigcommerce": {
+    "total": 1,
+    "blocking": 0
+   },
+   "storyblok": {
+    "total": 6,
+    "blocking": 0
+   },
+   "woocommerce": {
+    "total": 2,
+    "blocking": 0
+   },
+   "ghost": {
+    "total": 2,
+    "blocking": 1
+   },
+   "angular": {
+    "total": 8,
+    "blocking": 1
+   },
+   "remix": {
+    "total": 3,
+    "blocking": 1
+   },
+   "sveltekit": {
+    "total": 6,
+    "blocking": 1
+   },
+   "joomla": {
+    "total": 3,
+    "blocking": 0
+   },
+   "squarespace": {
+    "total": 1,
+    "blocking": 0
+   }
+  },
+  "perNetwork": {
+   "cloudflare": {
+    "total": 1135,
+    "blocking": 157
+   },
+   "vercel": {
+    "total": 62,
+    "blocking": 2
+   },
+   "azure-frontdoor": {
+    "total": 25,
+    "blocking": 1
+   },
+   "cloudfront": {
+    "total": 438,
+    "blocking": 84
+   },
+   "alibaba": {
+    "total": 36,
+    "blocking": 1
+   },
+   "akamai": {
+    "total": 289,
+    "blocking": 44
+   },
+   "imperva": {
+    "total": 17,
+    "blocking": 3
+   },
+   "fastly": {
+    "total": 206,
+    "blocking": 55
+   },
+   "netlify": {
+    "total": 24,
+    "blocking": 0
+   },
+   "google": {
+    "total": 139,
+    "blocking": 4
+   },
+   "bunny": {
+    "total": 13,
+    "blocking": 0
+   },
+   "varnish": {
+    "total": 35,
+    "blocking": 10
+   },
+   "sucuri": {
+    "total": 1,
+    "blocking": 0
+   },
+   "tencent": {
+    "total": 2,
+    "blocking": 0
+   }
+  },
+  "attempted": 5006,
+  "succeeded": 3630,
+  "crawled": 3677,
+  "carried": 0,
+  "partial": false,
+  "policyGaps": 566,
+  "quadrant": {
+   "gap": 566,
+   "openHonest": 2546,
+   "blockedHonest": 193,
+   "declaredOnly": 193
+  },
+  "perPosture": {
+   "blanket": 152,
+   "deliberate": 800,
+   "absent": 969,
+   "inherited": 1709
+  },
+  "perArchetype": {
+   "walled": 153,
+   "open": 2044,
+   "no-training": 221,
+   "undeclared": 969,
+   "selective": 202,
+   "assistant-only": 36,
+   "metered": 5
+  },
+  "histogram": [
+   0,
+   1,
+   22,
+   39,
+   192,
+   722,
+   736,
+   469,
+   357,
+   27
+  ],
+  "signalsObserved": 3630,
+  "declaredLicence": 15,
+  "contentSignal": 166,
+  "agentCard": 12,
+  "dateline": 504,
+  "authorship": 300
  }
 ]
